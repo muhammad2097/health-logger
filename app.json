@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Health Logger",
+    "slug": "health-logger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#EAF4FF"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#EAF4FF"
+      },
+      "package": "com.muhammad2097.healthlogger",
+      "versionCode": 1,
+      "permissions": []
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.muhammad2097.healthlogger"
+    },
+    "owner": "muhammad2097",
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "df9b3f76-8159-464f-b433-30b7980ed689"
+      }
+    }
+  }
+}
